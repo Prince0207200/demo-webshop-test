@@ -5,9 +5,10 @@
 🧰 Tools & Tech: Java, Selenium WebDriver, TestNG, Maven, WebDriverManager, Appium, Postman, JIRA, Jenkins, MySQL
 
 🔍 Overview
-A comprehensive QA project to validate the functionality and reliability of the Demo Web Shop e-commerce platform through both manual and automated testing. Includes backend validation, bug tracking, and CI integration.
+Comprehensive QA project to validate Demo Web Shop e-commerce platform functionality and reliability through manual and automated testing, backend validation, bug tracking, and CI integration.
 
 🛠️ Tech Stack
+
 Languages: Java (Core Java, OOP)
 
 Frameworks: Selenium WebDriver, TestNG, Maven
@@ -16,7 +17,7 @@ Design Pattern: Page Object Model (POM)
 
 Build Tool: Maven (Surefire Plugin)
 
-Automation Tools: WebDriverManager, Appium (for mobile)
+Automation Tools: WebDriverManager, Appium (mobile)
 
 API Testing: Postman
 
@@ -27,6 +28,7 @@ Database: MySQL
 CI/CD: Jenkins
 
 ✅ Functional Coverage
+
 User Registration
 
 Login (valid/invalid)
@@ -37,58 +39,62 @@ Add to Cart
 
 Checkout Flow
 
-API response verification
+API Response Verification
 
-Backend validation via SQL
+Backend Validation via SQL
 
 🔧 Manual Testing
-Created SRS (Software Requirements Specification)
+
+Created Software Requirements Specification (SRS)
 
 Wrote detailed test scenarios and cases
 
-Performed UI, functional, boundary & negative testing
+Performed UI, functional, boundary, and negative testing
 
 Logged bugs in JIRA with severity, steps, and screenshots
 
-Validated DB entries using SQL queries
+Validated database entries using SQL queries
 
 🤖 Automation Testing
-Developed test scripts in Java using Selenium, TestNG, and Maven
+
+Developed test scripts in Java with Selenium, TestNG, and Maven
 
 Followed Page Object Model for reusable components
 
-Handled browser setup via WebDriverManager
+Managed browser setup via WebDriverManager
 
-Executed tests via testng.xml & Maven CLI
+Executed tests via testng.xml and Maven CLI
 
-Automated critical workflows: registration, login, search, cart, and checkout
+Automated critical workflows: registration, login, search, cart, checkout
 
 Integrated Postman for API testing
 
 🔄 CI/CD Integration – Jenkins Pipeline
+
 Configured Jenkins pipeline to automate Selenium TestNG test execution
 
-Pipeline stages include:
+Pipeline stages:
 
-Checkout: Pull latest code from GitHub
+Checkout (GitHub)
 
-Build: Compile with Maven and resolve dependencies
+Build (Maven compile)
 
-Test Execution: Run automated tests using mvn clean test
+Test Execution (mvn clean test)
 
-Report Generation: Publish TestNG reports and email notifications
+Report Generation (TestNG reports, email notifications)
 
-Post-build Actions: Trigger notifications and downstream jobs
+Post-build actions (notifications, downstream jobs)
 
-Integrated Jenkins with GitHub for continuous integration on every commit
+Integrated Jenkins with GitHub for CI on every commit
 
-Scheduled nightly builds for regular test execution
+Scheduled nightly builds for continuous testing
 
-Managed Jenkins agents with required browser drivers
+Managed Jenkins agents with browser drivers
 
-Enabled parallel test execution via TestNG to reduce build time
+Enabled parallel test execution via TestNG to optimize build time
 
 📁 Folder Structure
+
 pgsql
 Copy
 Edit
@@ -102,16 +108,19 @@ src/
 ├── testng.xml
 └── pom.xml
 🚀 Run Instructions
-Prerequisites
+
+Prerequisites:
+
 JDK 11+
 
 Maven
 
 Chrome/Edge browser
 
-IntelliJ/Eclipse
+IntelliJ/Eclipse IDE
 
-Run Tests
+Run Tests:
+
 bash
 Copy
 Edit
@@ -121,4 +130,3 @@ mvn clean test
 # Or via TestNG
 Right-click testng.xml → Run as TestNG Suite
 Thank You!
-
